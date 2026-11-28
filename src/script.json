@@ -1,0 +1,122 @@
+[
+  {
+    "id": "s01",
+    "speaker": "syifa",
+    "scene": "opening",
+    "text": "Di era digital, teknologi informasi dan komunikasi berkembang dengan sangat pesat. Berbagai inovasi hadir untuk mempermudah kehidupan manusia. Namun, pernahkah kita berpikir, apakah kemampuan menguasai teknologi saja sudah cukup untuk disebut sebagai seorang profesional di bidang TIK?"
+  },
+  {
+    "id": "s02",
+    "speaker": "talitha",
+    "scene": "project",
+    "text": "Seorang profesional TIK tidak cukup hanya memiliki kemampuan teknis. Mereka juga harus memiliki kejujuran, integritas, dan tanggung jawab. Profesionalisme menjadi pembeda antara seseorang yang sekadar mampu menggunakan teknologi dengan seseorang yang dapat dipercaya dalam menjalankan pekerjaannya."
+  },
+  {
+    "id": "s03",
+    "speaker": "nadya",
+    "scene": "project",
+    "text": "Artinya, semakin besar kemampuan dan pengaruh teknologi yang kita miliki, semakin besar pula tanggung jawab yang harus kita jalankan. Teknologi seharusnya memberdayakan manusia, bukan justru merugikan."
+  },
+  {
+    "id": "s04",
+    "speaker": "syifa",
+    "scene": "concept",
+    "text": "Untuk memahami profesionalisme, kita perlu mengenal perbedaan moral dan etika. Moral merupakan pedoman internal seseorang mengenai baik dan buruk, seperti sebuah kompas yang mengarahkan tindakan."
+  },
+  {
+    "id": "s05",
+    "speaker": "talitha",
+    "scene": "concept",
+    "text": "Sementara itu, etika merupakan refleksi kritis dan rasional yang menjelaskan mengapa suatu tindakan harus dilakukan. Jika moral adalah kompas, maka etika adalah peta yang membantu kita menentukan arah tindakan yang tepat."
+  },
+  {
+    "id": "s06",
+    "speaker": "nadya",
+    "scene": "concept",
+    "text": "Keduanya juga harus berjalan seimbang dengan inovasi. Inovasi tanpa integritas dapat menjadi ancaman, sedangkan integritas tanpa inovasi dapat menyebabkan ketertinggalan."
+  },
+  {
+    "id": "s07",
+    "speaker": "syifa",
+    "scene": "professions",
+    "text": "Dalam bidang TIK, profesi mencakup pengembang perangkat lunak, analis keamanan siber, arsitek jaringan, dan berbagai spesialisasi lainnya. Setiap profesi memiliki standar dan tanggung jawab kepada masyarakat."
+  },
+  {
+    "id": "s08",
+    "speaker": "talitha",
+    "scene": "professions",
+    "text": "Profesionalisme dibangun melalui beberapa nilai inti, yaitu kejujuran dalam menyampaikan informasi, tanggung jawab dalam mengakui kesalahan, kerahasiaan dalam menjaga data, serta keadilan dalam memberikan perlakuan yang objektif."
+  },
+  {
+    "id": "s09",
+    "speaker": "nadya",
+    "scene": "professions",
+    "text": "Nilai tersebut diperkuat melalui kode etik profesi. Contohnya, ACM dan IEEE memiliki pedoman yang membantu profesional mengambil keputusan secara bertanggung jawab serta menjaga kepercayaan masyarakat."
+  },
+  {
+    "id": "s10",
+    "speaker": "syifa",
+    "scene": "violations",
+    "text": "Namun, dalam praktiknya, profesional TIK juga dapat menghadapi berbagai pelanggaran etika. Misalnya, plagiarisme dengan menggunakan karya orang lain tanpa atribusi yang layak."
+  },
+  {
+    "id": "s11",
+    "speaker": "talitha",
+    "scene": "violations",
+    "text": "Ada juga manipulasi data, yaitu mengubah atau memalsukan informasi secara sengaja untuk kepentingan tertentu. Selain itu, membocorkan informasi pribadi pengguna atau rahasia perusahaan merupakan pelanggaran terhadap kerahasiaan."
+  },
+  {
+    "id": "s12",
+    "speaker": "nadya",
+    "scene": "violations",
+    "text": "Tindakan tersebut bukan hanya merusak integritas sistem, tetapi juga dapat menghilangkan kepercayaan pengguna dan menimbulkan kerugian hukum maupun finansial."
+  },
+  {
+    "id": "s13",
+    "speaker": "syifa",
+    "scene": "integrity",
+    "text": "Karena itu, integritas data menjadi hal yang sangat penting. Setiap informasi harus disampaikan secara akurat, tidak dimanipulasi, serta dilindungi dari penyalahgunaan. Pengelolaan data juga harus mempertimbangkan dampaknya terhadap pihak yang bersangkutan."
+  },
+  {
+    "id": "s14",
+    "speaker": "talitha",
+    "scene": "integrity",
+    "text": "Dalam mengambil keputusan, seorang profesional juga perlu melakukan evaluasi etis melalui tiga hal, yaitu niat, perbuatan, dan akibat. Niat yang baik saja tidak cukup jika tindakan yang dilakukan ternyata merugikan orang lain."
+  },
+  {
+    "id": "s15",
+    "speaker": "syifa",
+    "scene": "training",
+    "text": "Profesionalisme tidak hanya menjadi tanggung jawab individu, tetapi juga membutuhkan dukungan organisasi. Organisasi dapat menyelenggarakan pelatihan etika, menerapkan kode etik internal, dan menciptakan lingkungan kerja yang mendukung integritas."
+  },
+  {
+    "id": "s16",
+    "speaker": "talitha",
+    "scene": "training",
+    "text": "Dari sisi individu, seorang profesional harus terus belajar, bertindak sesuai kode etik, dan berani melaporkan pelanggaran. Sementara itu, komunitas profesi dapat menjadi tempat untuk berbagi pengetahuan, saling mengingatkan, dan berkembang bersama."
+  },
+  {
+    "id": "s17",
+    "speaker": "nadya",
+    "scene": "future",
+    "text": "Pelanggaran etika dapat menimbulkan berbagai konsekuensi, mulai dari teguran, kehilangan reputasi, hingga sanksi hukum seperti pidana dan ganti rugi. Dampaknya juga dapat merusak kepercayaan pengguna dalam jangka panjang."
+  },
+  {
+    "id": "s18",
+    "speaker": "syifa",
+    "scene": "future",
+    "text": "Ke depannya, tantangan etika semakin kompleks. Kecerdasan buatan menghadirkan persoalan bias algoritma dan tanggung jawab atas keputusan AI. Internet of Things menuntut perlindungan perangkat dan privasi, sedangkan keamanan siber menghadapi ancaman serangan yang semakin canggih."
+  },
+  {
+    "id": "s19",
+    "speaker": "talitha",
+    "scene": "closing",
+    "text": "Pada akhirnya, menjadi profesional TIK bukan hanya tentang seberapa hebat kita menguasai teknologi, tetapi juga bagaimana kita menggunakannya dengan bijak, jujur, dan bertanggung jawab."
+  },
+  {
+    "id": "s20",
+    "speaker": "nadya",
+    "scene": "closing",
+    "text": "Dengan menggabungkan keahlian, integritas, dan komitmen untuk terus belajar, kita dapat menjadi profesional TIK yang unggul serta memberikan manfaat positif bagi masyarakat."
+  }
+]
